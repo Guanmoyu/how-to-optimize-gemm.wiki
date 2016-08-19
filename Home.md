@@ -250,3 +250,7 @@ We now attain 90% of the turbo boost peak of the processor!
 ![](./raw/master/figures/compare_MMult0_MMult-4x4-15.png) 
 ![](./raw/master/figures/compare_MMult-4x4-13_MMult-4x4-15.png)
 
+# Acknowledgement
+This material was partially sponsored by grants from the National Science Foundation (Awards ACI-1148125/1340293).
+
+_Any opinions, findings and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation (NSF)._
