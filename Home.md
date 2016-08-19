@@ -1,4 +1,4 @@
-From http://wiki.cs.utexas.edu/rvdg/HowToOptimizeGemm
+This series of wiki pages are originally from http://wiki.cs.utexas.edu/rvdg/HowToOptimizeGemm.
 
 Copyright by Prof. Robert van de Geijn (rvdg@cs.utexas.edu).
 
