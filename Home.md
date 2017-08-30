@@ -113,13 +113,13 @@ octave:1> PlotAll        % this will create the plot
 
 The performance graph (on my 1.7GHz Intel Core i5 MacBook Air) looks something like
 
-![](./raw/master/figures/compare_MMult0_vs_MMult0.png) 
+![](../raw/master/figures/compare_MMult0_vs_MMult0.png) 
 
 Notice that the two curves are right on top of each other because data for the same implementation are being compared.  From the fact that the top of the graph represents peak performance, it is obvious that this simple implementation achieves only a fraction of the ideal performance.
 
 A question, of course is, is this the best we can do?  We are going to walk through a sequence of optimizations, culminating in performance marked by "NEW" in the following graph:
 
-![](./raw/master/figures/compare_MMult0_MMult-4x4-15.png) 
+![](../raw/master/figures/compare_MMult0_MMult-4x4-15.png) 
 
 # Step-by-step optimizations
 
@@ -137,7 +137,7 @@ We will now lead the visitor through a series of optimizations.  In some cases, 
 
 This does not yield better performance:
 
-![](./raw/master/figures/compare_MMult0_MMult2.png) 
+![](../raw/master/figures/compare_MMult0_MMult2.png) 
 
 It does set us up for the next step.
 
@@ -155,7 +155,7 @@ It does set us up for the next step.
 
 At this point, we are starting to see some performance improvements:
 
-![](./raw/master/figures/compare_MMult0_MMult-1x4-5.png) 
+![](../raw/master/figures/compare_MMult0_MMult-1x4-5.png) 
 
 ## Further optimizing
 
