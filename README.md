@@ -1,5 +1,5 @@
 # How To Optimize Gemm
-https://github.com/SudoNohup/HowToOptimizeGemm/wiki
+https://github.com/flame/how-to-optimize-gemm/wiki
 
 (from http://wiki.cs.utexas.edu/rvdg/HowToOptimizeGemm)
 
