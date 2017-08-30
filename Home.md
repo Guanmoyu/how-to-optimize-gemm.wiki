@@ -177,7 +177,7 @@ At this point, we are starting to see some performance improvements:
 
 There is considerable improvement for problem sizes that fit (at least partially) in the L2 cache.  Still, there is a lot of room for improvement.
 
-![](./raw/master/figures/compare_MMult0_MMult-1x4-9.png) 
+![](../raw/master/figures/compare_MMult0_MMult-1x4-9.png) 
 
 # Computing a 4 x 4 block of C at a time
 
@@ -197,8 +197,8 @@ We now compute a 4 x 4 block of C at a time in order to use vector instructions 
 
 At this point, we are again starting to see some performance improvements:
 
-![](./raw/master/figures/compare_MMult0_MMult-4x4-5.png) 
-![](./raw/master/figures/compare_MMult-1x4-5_MMult-4x4-5.png) 
+![](../raw/master/figures/compare_MMult0_MMult-4x4-5.png) 
+![](../raw/master/figures/compare_MMult-1x4-5_MMult-4x4-5.png) 
 
  * We accumulate the elements of C in registers and use a register for elements of A
 
@@ -220,7 +220,7 @@ We now start optimizing differently as we did for the 1x4 case.
 
  * We rearrange the computation so that two rows of 4x4 block of C are computed at a time.
 
-  * * [Optimization (4x4) 9](./Optimization_4x4_9)
+  * [Optimization (4x4) 9](./Optimization_4x4_9)
 
  * We use vector registers and vector operations.
 
@@ -228,8 +228,8 @@ We now start optimizing differently as we did for the 1x4 case.
 
 We notice a considerable performance boost:
 
-![](./raw/master/figures/compare_MMult0_MMult-4x4-10.png) 
-![](./raw/master/figures/compare_MMult-1x4-9_MMult-4x4-10.png) 
+![](../raw/master/figures/compare_MMult0_MMult-4x4-10.png) 
+![](../raw/master/figures/compare_MMult-1x4-9_MMult-4x4-10.png) 
 
 Still, there is a lot of room for improvement.
 
@@ -241,8 +241,8 @@ Still, there is a lot of room for improvement.
 
 Now, performance is maintained:
 
-![](./raw/master/figures/compare_MMult0_MMult-4x4-11.png) 
-![](./raw/master/figures/compare_MMult-4x4-10_MMult-4x4-11.png) 
+![](../raw/master/figures/compare_MMult0_MMult-4x4-11.png) 
+![](../raw/master/figures/compare_MMult-4x4-10_MMult-4x4-11.png) 
 
 ## Packing into contiguous memory
 
@@ -254,8 +254,8 @@ Now, performance is maintained:
   
     This yields a surprisingly large performance boost: 
 
-![](./raw/master/figures/compare_MMult0_MMult-4x4-13.png) 
-![](./raw/master/figures/compare_MMult-4x4-11_MMult-4x4-13.png)
+![](../raw/master/figures/compare_MMult0_MMult-4x4-13.png) 
+![](../raw/master/figures/compare_MMult-4x4-11_MMult-4x4-13.png)
 
  * Finally, we pack the block of B so that we march through it contiguously.
 
@@ -265,8 +265,8 @@ Now, performance is maintained:
   
 We now attain 90% of the turbo boost peak of the processor!
  
-![](./raw/master/figures/compare_MMult0_MMult-4x4-15.png) 
-![](./raw/master/figures/compare_MMult-4x4-13_MMult-4x4-15.png)
+![](../raw/master/figures/compare_MMult0_MMult-4x4-15.png) 
+![](../raw/master/figures/compare_MMult-4x4-13_MMult-4x4-15.png)
 
 # Acknowledgement
 This material was partially sponsored by grants from the National Science Foundation (Awards ACI-1148125/1340293).
