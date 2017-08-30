@@ -32,7 +32,7 @@ File that holds parameters that control what data is collected
 
   * `print_matrix.c` Prints the contents of a matrix
 
-*`Plotting the results`
+* `Plotting the results`
 
   * `PlotAll.m` Plots graphs corresponding to the data in files `output_old.m` and `output_new.m`
 
